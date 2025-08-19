@@ -1,0 +1,6 @@
+streamlit
+langchain
+pinecone-client
+google-generativeai
+sentence-transformers
+pypdf
